@@ -1,0 +1,8 @@
+[
+  {"date": "2026-06-26", "room_type_id": "std-queen", "price": 189.0, "available": 12, "currency": "USD"},
+  {"date": "2026-06-27", "room_type_id": "std-queen", "price": 199.0, "available": 9, "currency": "USD"},
+  {"date": "2026-06-28", "room_type_id": "std-queen", "price": 199.0, "available": 7, "currency": "USD"},
+  {"date": "2026-06-26", "room_type_id": "std-king", "price": 209.0, "available": 0, "currency": "USD"},
+  {"date": "2026-06-27", "room_type_id": "std-king", "price": 219.0, "available": 0, "currency": "USD"},
+  {"date": "2026-06-28", "room_type_id": "std-king", "price": 219.0, "available": 3, "currency": "USD"}
+]

@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "is_mine": { "type": "boolean" },
+    "intent": { "type": "string", "enum": ["replied", "declined", "stop_contact", "other"] },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+    "needs_person": { "type": "boolean" },
+    "reasons": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["is_mine", "intent", "confidence", "needs_person", "reasons"],
+  "additionalProperties": false
+}

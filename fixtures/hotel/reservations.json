@@ -1,0 +1,14 @@
+[
+  {"id": "R-20931", "external_ref": "MH-20931", "status": "confirmed",
+   "check_in": "2026-06-19", "check_out": "2026-06-21", "room_type_id": "std-king",
+   "room_type_name": "Standard King", "adults": 2, "children": 0, "source": "direct",
+   "total": 3120.0, "currency": "USD", "created_at": "2026-06-03T09:12:00Z",
+   "guest": {"id": "G-501", "first_name": "Tom", "last_name": "Alvarez",
+             "email": "tom.alvarez@example.com", "phone": "+1 555 0142", "language": "en"}},
+  {"id": "R-20702", "external_ref": "MH-20702", "status": "confirmed",
+   "check_in": "2026-06-26", "check_out": "2026-06-28", "room_type_id": "std-queen",
+   "room_type_name": "Standard Queen", "adults": 2, "children": 0, "source": "direct",
+   "total": 398.0, "currency": "USD", "created_at": "2026-04-02T10:00:00Z",
+   "guest": {"id": "G-377", "first_name": "Rowan", "last_name": "Pike",
+             "email": "rowan.pike@example.com", "phone": "+1 555 0143", "language": "en"}}
+]

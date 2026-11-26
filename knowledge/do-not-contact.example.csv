@@ -1,0 +1,6 @@
+# Anyone listed here is never written to by the follow-up agent.
+# One entry per line: a full email address, or a whole domain written as @example.org.
+# Copy this file to knowledge/do-not-contact.csv and add your own.
+address,reason
+unsubscribed.guest@example.com,asked not to be contacted
+@blocked-sender.example.org,whole company asked not to be contacted

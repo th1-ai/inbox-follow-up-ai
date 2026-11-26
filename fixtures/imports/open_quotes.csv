@@ -1,0 +1,4 @@
+quote_id,guest_email,guest_name,language,mailbox_address,sent_message_id,subject,sent_at,valid_until,check_in,check_out,total,currency,summary
+Q-ENQ-20260602-0011,casey.morgan@example.com,Casey Morgan,en,reservations@example.com,<q11@mail.example.com>,Your quote for 3-6 July [Q-ENQ-20260602-0011],2026-06-02T14:10:00Z,2026-06-09T14:10:00Z,2026-07-03,2026-07-06,960.00,USD,1 room for 3 nights
+Q-GRP-20260601-0006,sam.rivera@example.com,Sam Rivera,es,reservations@example.com,<q6@mail.example.com>,Your group quote for 24-26 July [Q-GRP-20260601-0006],2026-06-01T13:00:00Z,2026-06-12T13:00:00Z,2026-07-24,2026-07-26,5400.00,USD,9 rooms for 2 nights
+Q-EVT-20260529-0003,jo.baptiste@example.com,Jo Baptiste,fr,reservations@example.com,<q3b@mail.example.com>,Your event quote for 4 July [Q-EVT-20260529-0003],2026-05-29T11:30:00Z,2026-06-12T11:30:00Z,2026-07-04,2026-07-05,4200.00,USD,garden party for 40 and 6 rooms

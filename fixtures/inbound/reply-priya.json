@@ -1,0 +1,14 @@
+{
+  "id": "reply-priya",
+  "thread_id": "<q4@mail.example.com>",
+  "message_id": "<reply-priya@mail.example.com>",
+  "references": "<q4@mail.example.com>",
+  "in_reply_to": "<q4@mail.example.com>",
+  "from": "priya.nair@example.com",
+  "from_name": "Priya Nair",
+  "to": ["reservations@example.com"],
+  "subject": "Re: Your quote for 8-11 July [Q-ENQ-20260601-0004]",
+  "body": "Hello,\n\nThank you, the suite looks lovely. Could you add a crib to the room? We would like to go ahead if that is possible.\n\nPriya",
+  "received_at": "2026-06-03T16:20:00Z",
+  "folder": "INBOX"
+}

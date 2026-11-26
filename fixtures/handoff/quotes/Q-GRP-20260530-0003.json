@@ -1,0 +1,27 @@
+{
+  "contract": "inbox-handoff/1",
+  "quote_id": "Q-GRP-20260530-0003",
+  "agent": "groups",
+  "status": "open",
+  "shadow": true,
+  "guest_email": "marcus.ellery@example.com",
+  "guest_name": "Marcus Ellery",
+  "language": "en",
+  "mailbox_address": "reservations@example.com",
+  "thread_id": "<g9f1@mail.example.com>",
+  "sent_message_id": "<q3@mail.example.com>",
+  "subject": "Group block for 17-20 July [Q-GRP-20260530-0003]",
+  "sent_at": "2026-05-30T13:15:00Z",
+  "valid_until": "2026-06-10T13:15:00Z",
+  "check_in": "2026-07-17",
+  "check_out": "2026-07-20",
+  "total": 8460.00,
+  "currency": "USD",
+  "summary": "12 rooms for 3 nights, group block",
+  "chases": [
+    {"n": 1, "due_at": "2026-06-01T14:00:00Z", "drafted_at": "2026-06-01T14:05:00Z",
+     "approved_at": "2026-06-01T15:30:00Z", "sent_at": ""}
+  ],
+  "closed_reason": "",
+  "updated_at": "2026-06-01T15:30:00Z"
+}

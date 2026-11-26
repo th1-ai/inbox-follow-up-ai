@@ -1,0 +1,12 @@
+{
+  "id": "parking-question",
+  "thread_id": "parking-question",
+  "message_id": "<parking-question@mail.example.com>",
+  "from": "lee.fontaine@example.com",
+  "from_name": "Lee Fontaine",
+  "to": ["reservations@example.com"],
+  "subject": "Parking at the hotel",
+  "body": "Hi, do you have parking for a small van? We are staying with you next month.",
+  "received_at": "2026-06-03T09:00:00Z",
+  "folder": "INBOX"
+}

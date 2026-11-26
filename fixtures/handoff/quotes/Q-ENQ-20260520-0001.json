@@ -1,0 +1,29 @@
+{
+  "contract": "inbox-handoff/1",
+  "quote_id": "Q-ENQ-20260520-0001",
+  "agent": "enquiry",
+  "status": "open",
+  "shadow": false,
+  "guest_email": "grace.okafor@example.com",
+  "guest_name": "Grace Okafor",
+  "language": "en",
+  "mailbox_address": "reservations@example.com",
+  "thread_id": "<h8k3@mail.example.com>",
+  "sent_message_id": "<q1@mail.example.com>",
+  "subject": "Your quote for 12-14 June [Q-ENQ-20260520-0001]",
+  "sent_at": "2026-05-20T16:00:00Z",
+  "valid_until": "2026-05-27T16:00:00Z",
+  "check_in": "2026-06-12",
+  "check_out": "2026-06-14",
+  "total": 640.00,
+  "currency": "USD",
+  "summary": "1 room, 2 nights",
+  "chases": [
+    {"n": 1, "due_at": "2026-05-22T14:00:00Z", "drafted_at": "2026-05-22T14:05:00Z",
+     "approved_at": "2026-05-22T15:00:00Z", "sent_at": "2026-05-22T15:02:00Z"},
+    {"n": 2, "due_at": "2026-05-25T14:00:00Z", "drafted_at": "2026-05-25T14:05:00Z",
+     "approved_at": "2026-05-25T15:00:00Z", "sent_at": "2026-05-25T15:02:00Z"}
+  ],
+  "closed_reason": "",
+  "updated_at": "2026-05-25T15:02:00Z"
+}

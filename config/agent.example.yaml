@@ -1,0 +1,95 @@
+# ---------------------------------------------------------------------------
+# agent.yaml - Inbox Follow-up AI's own knobs. `make setup` copies this to
+# config/agent.yaml; edit that copy, this example stays as a clean reference.
+#
+# The Nudger tracks every open quote your team sent. If the guest has not
+# answered, it drafts a short follow-up on day 2 and a last one on day 5. It
+# stops the moment the guest replies, books or says no. Every follow-up waits
+# in the review queue for your team's OK. Nothing here can turn that off.
+# ---------------------------------------------------------------------------
+
+# This agent reads the PMS (booked check) and the mailbox (reply check) and the
+# handoff folder. It never reads chat or sheets, so no sample-data warning
+# is printed for those two.
+systems_used: [pms, email]
+
+# --- Where the quotes come from ---------------------------------------------
+intake:
+  mode: auto            # auto | handoff | imap
+  # auto:    use the shared handoff folder when the router is running, else
+  #          read data/imports/open_quotes.csv (standalone).
+  # handoff: read quotes/*.json from the shared folder only.
+  # imap:    standalone. Quotes come from data/imports/open_quotes.csv.
+  gate_confidence: 0.80 # a reply is filed as "declined" only when the gate is this sure
+
+handoff:
+  dir: ../inbox-handoff # shared folder; relative paths resolve from the repo root
+  router_stale_minutes: 15
+  agent_stale_minutes: 60
+  claim_timeout_minutes: 30
+  ttl_hours: 4
+  max_hops: 2
+  retention_days: 30
+
+# Mailboxes this agent may read to see whether a guest answered. Read-only:
+# the agent never marks mail as read, never moves it, never deletes it.
+# Credentials come from <env_prefix>EMAIL_PASSWORD, <env_prefix>IMAP_HOST and so
+# on (for example SALES_EMAIL_PASSWORD). An empty env_prefix uses the plain
+# EMAIL_PASSWORD / IMAP_HOST variables. With systems.email.adapter: mock the
+# list is ignored and the sample mailbox in fixtures/inbound/ is read.
+mailboxes:
+  - name: reservations
+    address: reservations@example.com
+    env_prefix: ""
+  # - name: sales
+  #   address: sales@example.com
+  #   env_prefix: "SALES_"
+
+# --- The follow-up rules ----------------------------------------------------
+follow_up:
+  days: [2, 5]              # calendar days after the quote was sent: first chase, last chase
+  send_hour: 10             # local hour (hotel.timezone) a chase is due
+  skip_weekends: false      # true: a chase due on Saturday or Sunday moves to Monday
+  grace_hours: 24           # a quote stays open this long after valid_until
+  expire_after_days: 8      # after the last chase, close the quote this many days after it was sent
+  late_after_hours: 48      # a chase drafted this long after it was due is marked late
+  scan_replies: true        # read-only mailbox check for a guest answer
+  scan_sent_folder: false   # standalone: read the Sent folder for subjects with [Q-...]
+  sent_folder: "Sent"
+  check_availability: false # true: re-check the quoted room types before a chase (needs rates)
+  banned_words:             # a draft containing one of these is queued as needs_human
+    - discount
+    - "% off"
+    - cheaper
+    - last chance
+    - hurry
+    - limited time
+    - only 1 room
+    - only one room
+    - act now
+    - price drop
+    - special offer
+    - final offer
+  # demo_now freezes the clock for `make demo` and the tests. It is ignored in a real run.
+  demo_now: "2026-06-04T15:00:00Z"
+
+# What every action is allowed to do. Guest-facing sends are locked to "draft":
+# the agent prepares the email, a person approves it. "send" is refused.
+actions:
+  chase: draft
+
+# Anyone listed in knowledge/do-not-contact.csv is never written to.
+do_not_contact_file: knowledge/do-not-contact.csv
+
+# --- What runs when ----------------------------------------------------------
+# `make schedule ARGS="--all"` prints one cron / launchd / systemd snippet per job.
+schedule:
+  sweep:
+    command: "tools/run.py --once"
+    cadence: "0 * * * *"        # every hour, on the hour
+  main:
+    command: "tools/run.py --once --replies-only"
+    cadence: "*/10 * * * *"     # every 10 minutes: reply detection and live sends
+
+# Per-run limit on quotes looked at.
+limit: 200

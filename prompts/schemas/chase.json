@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "body_md": { "type": "string", "minLength": 20, "maxLength": 1200 },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+  },
+  "required": ["body_md", "confidence"],
+  "additionalProperties": false
+}

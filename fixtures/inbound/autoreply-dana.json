@@ -1,0 +1,15 @@
+{
+  "id": "autoreply-dana",
+  "thread_id": "<q7@mail.example.com>",
+  "message_id": "<autoreply-dana@mail.example.com>",
+  "references": "<q7@mail.example.com>",
+  "in_reply_to": "<q7@mail.example.com>",
+  "from": "dana.whitfield@example.com",
+  "from_name": "Dana Whitfield",
+  "to": ["reservations@example.com"],
+  "subject": "Automatic reply: Your quote for 26-29 June [Q-ENQ-20260602-0007]",
+  "body": "I am out of the office until 10 June with limited access to email. I will reply when I am back.",
+  "headers": {"Auto-Submitted": "auto-replied"},
+  "received_at": "2026-06-02T12:41:00Z",
+  "folder": "INBOX"
+}

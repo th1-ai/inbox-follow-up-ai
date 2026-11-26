@@ -1,0 +1,27 @@
+{
+  "contract": "inbox-handoff/1",
+  "quote_id": "Q-EVT-20260528-0002",
+  "agent": "events",
+  "status": "open",
+  "shadow": false,
+  "guest_email": "tom.alvarez@example.com",
+  "guest_name": "Tom Alvarez",
+  "language": "en",
+  "mailbox_address": "reservations@example.com",
+  "thread_id": "<e5d2@mail.example.com>",
+  "sent_message_id": "<q2@mail.example.com>",
+  "subject": "Rehearsal dinner and rooms, 19-21 June [Q-EVT-20260528-0002]",
+  "sent_at": "2026-05-28T14:30:00Z",
+  "valid_until": "2026-06-11T14:30:00Z",
+  "check_in": "2026-06-19",
+  "check_out": "2026-06-21",
+  "total": 3120.00,
+  "currency": "USD",
+  "summary": "rehearsal dinner for 30 and 8 rooms",
+  "chases": [
+    {"n": 1, "due_at": "2026-05-30T14:00:00Z", "drafted_at": "2026-05-30T14:05:00Z",
+     "approved_at": "2026-05-30T16:00:00Z", "sent_at": "2026-05-30T16:05:00Z"}
+  ],
+  "closed_reason": "",
+  "updated_at": "2026-05-30T16:05:00Z"
+}
